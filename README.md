@@ -24,13 +24,11 @@ python3 -m http.server 8080
 
 Open [http://localhost:8080](http://localhost:8080).
 
-## Deploy (GitHub Pages)
+## Live site
 
-1. Repo Settings → Pages → Source: **Deploy from a branch**
-2. Branch: `main` / folder: `/ (root)`
-3. Site will be at `https://colbymorris08.github.io/ColbyMorris/`
+**https://colbymorris08.github.io/ColbyMorris/**
 
-For a custom domain, add a `CNAME` file in the repo root.
+Source: GitHub Pages from `main` `/ (root)`. For a custom domain, add a `CNAME` file in the repo root.
 
 ## Links
 
