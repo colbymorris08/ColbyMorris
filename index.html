@@ -32,7 +32,6 @@
         <a href="#field">On the Field</a>
         <a href="#lab">In the Lab</a>
         <a href="#page">On the Page</a>
-        <a href="#strategy">Strategy</a>
         <a href="#languages">Languages</a>
         <a href="assets/documents/resume.pdf">Resume</a>
       </nav>
@@ -63,7 +62,7 @@
           <a href="#field"><strong>On the Field</strong><span>Playing &amp; coaching</span></a>
           <a href="#lab"><strong>In the Lab</strong><span>Code &amp; models</span></a>
           <a href="#page"><strong>On the Page</strong><span>Writing &amp; tweets</span></a>
-          <a href="#strategy"><strong>Strategy</strong><span>Scouting samples</span></a>
+          <a href="#languages"><strong>Languages</strong><span>Spanish &amp; more</span></a>
         </div>
       </div>
     </section>
@@ -110,9 +109,14 @@
             <p>MiLB pitcher with the New York Mets and Seattle Mariners (through AAA Tacoma); LVBP with Bravos de Margarita.</p>
           </article>
           <article class="role">
+            <h3>MBA Data Science Intern — Red Bull New York (MLS)</h3>
+            <div class="when">May – Aug 2026</div>
+            <p>Rebuilt transfer-market player valuation in R with StatsBomb, SkillCorner, and Transfermarkt; tested metric stability/redundancy and validated model outputs under Git version control.</p>
+          </article>
+          <article class="role">
             <h3>Data Operations / Pitching Trainer — Driveline Baseball</h3>
             <div class="when">May 2023 – Feb 2024</div>
-            <p>Python/SQL pipelines, APIs, and biomechanics/ball-flight workflows for R&amp;D and training.</p>
+            <p>Hands-on with pitchers on pitch design and ball-flight feedback. Built Python/SQL/API pipelines; worked with PULSE IMU workload management used across MLB orgs; improved Moneyball scripting; auto-translated Blast Motion scripts for multilingual athlete workflows.</p>
           </article>
         </div>
       </div>
@@ -123,72 +127,169 @@
         <div class="section-kicker">In the Lab</div>
         <h2 class="section-title">Research, tools &amp; code</h2>
         <p class="section-intro">
-          Pitch design apps, player valuation models, international metric crossover,
-          and Streamlit tools built for coaches, agents, and front offices.
+          Cross-sport analytics — baseball, soccer, basketball — plus computer vision, LLM research,
+          and the same data stack I use on the field: pybaseball, MLB Stats API, Trackman, Rapsodo, Edgertronic, and PULSE.
         </p>
 
         <div class="skills" aria-label="Skills">
           <span>Python</span>
           <span>SQL</span>
+          <span>R</span>
           <span>HTML / CSS / JS</span>
           <span>Git</span>
           <span>Machine Learning</span>
           <span>Computer Vision</span>
           <span>Large Language Models</span>
+          <span>RAG</span>
+          <span>pybaseball</span>
+          <span>MLB Stats API</span>
           <span>Trackman</span>
           <span>Rapsodo</span>
           <span>Edgertronic</span>
-          <span>R</span>
+          <span>PULSE</span>
+          <span>Blast Motion</span>
           <span>BigQuery</span>
         </div>
 
+        <h3 class="subsection-title">Cross-sport</h3>
         <div class="grid-2">
-          <a class="card" href="https://github.com/colbymorris08/Pitch-Design-App" target="_blank" rel="noopener">
+          <a class="card" href="https://x.com/Colbasaur08/status/2088315077497897447" target="_blank" rel="noopener">
+            <div class="meta">MLS · R · StatsBomb · SkillCorner</div>
+            <h3>Red Bull New York — Transfer Valuation</h3>
+            <p>Rebuilt NYRB’s transfer-market valuation methodology: stability and redundancy checks on StatsBomb / SkillCorner / Transfermarkt features, then validated outputs for acquisition decisions.</p>
+            <div class="tags"><span class="tag">Soccer</span><span class="tag">Valuation</span></div>
+          </a>
+          <a class="card" href="https://colbymorris08.github.io/bundesliga-transfer-traits/" target="_blank" rel="noopener">
+            <div class="meta">Haas · FBref · StatsBomb</div>
+            <h3>Bundesliga Transfer Traits</h3>
+            <p>Which prior-league traits travel into the Bundesliga? Consistency floors, near-duplicate cuts, and interactive radar explorers — prior player profile beats league label in the open-data subset.</p>
+            <div class="tags"><span class="tag">Soccer</span><span class="tag">Cross-sport</span></div>
+          </a>
+          <a class="card" href="https://wnba-nba-biomechanics-colbymorris08.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Streamlit · Motion capture</div>
+            <h3>WNBA / NBA Free-Throw Biomechanics</h3>
+            <p>MLSE open mocap: elbow ROM is the standout predictor of make vs miss (d ≈ 0.57). Height-adjusted arc and ROM implications for WNBA vs NBA shooting patterns.</p>
+            <div class="tags"><span class="tag">Basketball</span><span class="tag">Biomechanics</span></div>
+          </a>
+          <a class="card" href="https://goalkeeper-heatmap-eurowomen2025-colbymorris.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Streamlit · StatsBomb</div>
+            <h3>Women’s Euros Goalkeeper Heatmaps</h3>
+            <p>Interactive GK performance maps for Euro Women 2025 using StatsBomb event data.</p>
+            <div class="tags"><span class="tag">Soccer</span></div>
+          </a>
+          <a class="card" href="https://championship-oxford-player-valuation-colbymorris.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Streamlit · EFL</div>
+            <h3>Oxford United Player Valuation</h3>
+            <p>Scenario-mapped asset values for a Championship club roster — same surplus thinking applied outside baseball.</p>
+            <div class="tags"><span class="tag">Soccer</span><span class="tag">Valuation</span></div>
+          </a>
+          <a class="card" href="https://49ersrd-colbymorris08.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Streamlit · NFL</div>
+            <h3>NFL Injury Risk (49ers R&amp;D sample)</h3>
+            <p>Example injury-risk modeling project for an NFL R&amp;D internship case.</p>
+            <div class="tags"><span class="tag">Football</span></div>
+          </a>
+          <a class="card" href="https://chess-basketball-evaluator-colbymorris.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Streamlit</div>
+            <h3>Chess–Basketball Evaluator</h3>
+            <p>Evaluates basketball possessions with a chess-inspired decision frame — cross-domain pattern recognition.</p>
+            <div class="tags"><span class="tag">Basketball</span></div>
+          </a>
+        </div>
+
+        <h3 class="subsection-title">Baseball · Streamlit &amp; apps</h3>
+        <div class="grid-2">
+          <a class="card" href="https://pitch-design-app-colbymorris.streamlit.app/" target="_blank" rel="noopener">
             <div class="meta">Python · Streamlit · ★3</div>
             <h3>Pitch Design App</h3>
-            <p>Automation tool to educate coaches and players on pitch design workflows.</p>
-            <div class="tags"><span class="tag">Streamlit</span><span class="tag">Pitching</span></div>
+            <p>Automation to educate coaches and players on pitch-design workflows — shapes, tunnels, and feedback loops.</p>
+            <div class="tags"><span class="tag">Pitching</span><span class="tag">Streamlit</span></div>
           </a>
-          <a class="card" href="https://github.com/colbymorris08/InternationalMLB_MetricCrossover" target="_blank" rel="noopener">
-            <div class="meta">HTML · Research</div>
-            <h3>International Metric Crossover</h3>
-            <p>NPB / KBO / CPBL ↔ MLB equivalencies for transfers and acquisition decisions.</p>
-            <div class="tags"><span class="tag">International</span><span class="tag">Scouting</span></div>
-          </a>
-          <a class="card" href="https://github.com/colbymorris08/angels-player-valuation" target="_blank" rel="noopener">
-            <div class="meta">Python · Monte Carlo</div>
-            <h3>Player Valuation Model</h3>
-            <p>Asset values with age curves, injury hazard, salary, and Monte Carlo surplus distributions.</p>
-            <div class="tags"><span class="tag">WAR</span><span class="tag">Contracts</span></div>
-          </a>
-          <a class="card" href="https://github.com/colbymorris08/Lineup-AdjustedwOBA-Clean" target="_blank" rel="noopener">
+          <a class="card" href="https://lineup-adjustedwoba-clean-colbymorris.streamlit.app/" target="_blank" rel="noopener">
             <div class="meta">Python · Streamlit</div>
             <h3>Lineup-Adjusted wOBA</h3>
             <p>Models lineup protection and context effects on offensive production.</p>
-            <div class="tags"><span class="tag">Offense</span><span class="tag">Modeling</span></div>
+            <div class="tags"><span class="tag">Offense</span></div>
+          </a>
+          <a class="card" href="https://angels-player-valuation-colbymorris.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Python · Monte Carlo</div>
+            <h3>Player Valuation Model</h3>
+            <p>Age curves, injury hazard, salary, and Monte Carlo surplus distributions for MLB/MiLB assets.</p>
+            <div class="tags"><span class="tag">Contracts</span></div>
+          </a>
+          <a class="card" href="https://testams-colbymorris.streamlit.app/" target="_blank" rel="noopener">
+            <div class="meta">Streamlit · AMS</div>
+            <h3>Athlete Monitoring System</h3>
+            <p>Wellness, performance, workload, and biomechanics dashboard prototype for day-to-day PD staff.</p>
+            <div class="tags"><span class="tag">Workload</span></div>
           </a>
           <a class="card" href="https://github.com/colbymorris08/ApexDraftModel" target="_blank" rel="noopener">
             <div class="meta">Python · ML</div>
             <h3>Apex Draft / Service Model</h3>
-            <p>Predicts whether amateurs and MiLB players reach meaningful MLB service.</p>
-            <div class="tags"><span class="tag">Draft</span><span class="tag">Agency</span></div>
+            <p>Predicts whether amateurs and MiLB players reach meaningful MLB service time.</p>
+            <div class="tags"><span class="tag">Agency</span></div>
           </a>
-          <a class="card" href="https://github.com/colbymorris08/PreFlightCommand" target="_blank" rel="noopener">
-            <div class="meta">JavaScript · CV</div>
-            <h3>PreFlight Command</h3>
-            <p>Mitt-target vs. location analysis with OpenCommand and Preflight cmitt video.</p>
-            <div class="tags"><span class="tag">Computer Vision</span></div>
-          </a>
-          <a class="card" href="https://pitch-design-app-colbymorris.streamlit.app/" target="_blank" rel="noopener">
-            <div class="meta">Live app</div>
-            <h3>Pitch Design Automation</h3>
-            <p>Deployed Streamlit app for pitch-design education and workflows.</p>
+          <a class="card" href="https://github.com/colbymorris08/InternationalMLB_MetricCrossover" target="_blank" rel="noopener">
+            <div class="meta">Research</div>
+            <h3>International Metric Crossover</h3>
+            <p>NPB / KBO / CPBL ↔ MLB equivalencies for transfers and acquisition decisions.</p>
+            <div class="tags"><span class="tag">International</span></div>
           </a>
           <a class="card" href="https://share.streamlit.io/user/colbymorris08" target="_blank" rel="noopener">
             <div class="meta">Streamlit Cloud</div>
-            <h3>All Streamlit apps →</h3>
-            <p>WNBA biomechanics, Oxford valuation, goalkeeper heatmaps, AMS, and more.</p>
+            <h3>All apps →</h3>
+            <p>Full Streamlit profile — baseball, soccer, basketball, and monitoring tools in one place.</p>
           </a>
+        </div>
+
+        <h3 class="subsection-title">Computer vision &amp; video</h3>
+        <div class="grid-2">
+          <a class="card" href="https://colbymorris08.github.io/PreFlightCommand/" target="_blank" rel="noopener">
+            <div class="meta">JavaScript · OpenCommand · Statcast</div>
+            <h3>PreFlight Command</h3>
+            <p>Glove CV mitt targets vs Statcast locations — outing/pitch/baserunner filters and Savant video. Computer vision for command feedback.</p>
+            <div class="tags"><span class="tag">Computer Vision</span></div>
+          </a>
+          <article class="card">
+            <div class="meta">Edgertronic · Trackman · Rapsodo</div>
+            <h3>High-speed pitch design stack</h3>
+            <p>Edgertronic for spin/axis cues; Trackman and Rapsodo for movement and release — same toolkit used with pro pitchers in PD settings.</p>
+            <div class="tags"><span class="tag">Pitch Design</span></div>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Driveline · data &amp; AI</h3>
+        <div class="grid-2">
+          <article class="card">
+            <div class="meta">PULSE · Workload</div>
+            <h3>PULSE &amp; workload management</h3>
+            <p>Worked with Driveline’s PULSE IMU pipeline — acquiring and analyzing throwing workload for pitchers, the same stack used by dozens of MLB orgs and college programs.</p>
+            <div class="tags"><span class="tag">Pitchers</span><span class="tag">Health</span></div>
+          </article>
+          <article class="card">
+            <div class="meta">Blast Motion · Localization</div>
+            <h3>Blast Motion script auto-translation</h3>
+            <p>Automated translation of Blast Motion athlete scripts so multilingual players and coaches get the same swing feedback without manual rewrites.</p>
+            <div class="tags"><span class="tag">i18n</span><span class="tag">PD</span></div>
+          </article>
+          <article class="card">
+            <div class="meta">Python · Scripting</div>
+            <h3>Moneyball script improvements</h3>
+            <p>Hardened and extended Moneyball-style analysis scripts for faster pitcher/hitter evaluation loops inside R&amp;D and training workflows.</p>
+            <div class="tags"><span class="tag">pybaseball</span></div>
+          </article>
+          <article class="card">
+            <div class="meta">LLMs · RAG · ML research</div>
+            <h3>RAG system &amp; AI research</h3>
+            <p>Retrieval-augmented generation over baseball knowledge bases — pairing LLMs with structured stats (pybaseball, MLB Stats API) for scout/coach Q&amp;A and research acceleration.</p>
+            <div class="tags"><span class="tag">LLM</span><span class="tag">RAG</span></div>
+          </article>
+          <article class="card">
+            <div class="meta">Python · APIs</div>
+            <h3>pybaseball + MLB Stats API</h3>
+            <p>Day-to-day data layer for Statcast, schedules, live feeds, and custom leaderboards — feeding Streamlit apps, advance reports, and valuation models.</p>
+            <div class="tags"><span class="tag">Data Eng</span></div>
+          </article>
         </div>
       </div>
     </section>
@@ -268,73 +369,6 @@
             <p>Follow for PD notes, international baseball, and live advance work.</p>
           </a>
         </div>
-      </div>
-    </section>
-
-    <section id="strategy">
-      <div class="section-inner">
-        <div class="section-kicker">Strategy</div>
-        <h2 class="section-title">How I think about the game</h2>
-        <p class="section-intro">
-          Principles I use day to day in advance work, pitcher development, and international evaluation —
-          shaped by playing, coaching, and front-office analytics.
-        </p>
-
-        <article class="strategy-block">
-          <h3>Look past the ERA when the arsenal is stable</h3>
-          <div class="meta">Pitching</div>
-          <p>
-            If velocity, movement, chase, and whiff barely change year to year, the regression is often
-            in contact quality and mix — fly-ball and air-pull rates, secondaries getting hit for damage —
-            not a sudden stuff collapse. Adjustments should target usage, location, and which pitches
-            still earn their keep on run value, not a full rewrite of the arsenal.
-          </p>
-        </article>
-
-        <article class="strategy-block">
-          <h3>Advance that fits on one page</h3>
-          <div class="meta">Scouting</div>
-          <p>
-            Build the plan from the hitter outward: where they do damage, where they chase and miss,
-            and which pitch types they actually handle. Match that to what the starter already does well —
-            early-count pitches and putaways — then hand coaches a short story, a tight table, and heat maps.
-            When results go sideways after good adherence, sort execution, stuff, tipping, opponent adjustment,
-            and noise before throwing out the plan.
-          </p>
-        </article>
-
-        <article class="strategy-block">
-          <h3>Cross-league projection is about stability, not one showcase</h3>
-          <div class="meta">International</div>
-          <p>
-            Short tournament samples are useful color; multi-year command and strikeout-to-walk trends
-            travel more reliably. Role grades should weight arsenal depth, feel, and durability alongside velo.
-            After a jump to MLB, plan for swing-plane and zone differences — vertical chase, sequencing that
-            hides average heaters — and insist on medicals and biomechanics before locking a projection.
-          </p>
-        </article>
-
-        <article class="strategy-block">
-          <h3>Scout to your development edge</h3>
-          <div class="meta">Player development</div>
-          <p>
-            Identify traits that translate, and players whose gaps your coaches and performance staff
-            are good at closing. Grow surplus in what you develop best, then use that depth to fill holes.
-            When picks miss, ask whether it was identification, model confidence, or development —
-            and keep scouting, analytics, and coaching in the same conversation instead of competing reports.
-          </p>
-        </article>
-
-        <article class="strategy-block">
-          <h3>Free agency is performance, health, and market — together</h3>
-          <div class="meta">Player valuation</div>
-          <p>
-            Baseline with results and expected metrics, then layer stuff/command, age, and medical history.
-            Comps and contract markets set the price; the recommendation is where upside, leverage role,
-            and remaining health risk actually meet. Agency and club seats both need that full picture —
-            not a single leaderboard rank.
-          </p>
-        </article>
       </div>
     </section>
 

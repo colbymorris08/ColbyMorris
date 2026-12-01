@@ -7,10 +7,13 @@ Inspired by the structure and feel of [hedgertronic.com](https://hedgertronic.co
 ## Sections
 
 - **On the Field** — Playing career and baseball ops / coaching roles
-- **In the Lab** — Skills, GitHub projects, and Streamlit apps
+- **In the Lab** — Cross-sport projects, Streamlit apps, CV, Driveline/PULSE/AI
 - **On the Page** — Pitcher List & Mets Minors writing, featured X posts
-- **Strategy** — Pitching, advance, international, and valuation principles
 - **Languages** — Spanish, Japanese, French, Latin
+
+## Private drafts
+
+Unlisted (not in public nav, `robots.txt` disallows): [`/private/`](private/) — strategy questionnaire notes + deeper CV drafts. Open locally via `http://localhost:8080/private/`.
 
 ## Local preview
 

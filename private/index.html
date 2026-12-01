@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#0a1222" />
+  <title>Private — Colby Morris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="icon" href="../assets/images/avatar.jpg" />
+  <style>
+    .private-banner {
+      margin: calc(var(--header-h) + 1.5rem) auto 0;
+      width: min(100% - 2rem, var(--max));
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 89, 16, 0.35);
+      background: var(--accent-soft);
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+    .private-banner strong { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="brand" href="../">Colby Morris</a>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="../">← Public site</a>
+        <a href="#strategy">Strategy drafts</a>
+        <a href="#cv">Computer vision</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" style="padding-top: 0.5rem;">
+    <div class="private-banner">
+      <strong>Private draft tab.</strong> Not linked from the public site. Questionnaire-derived notes stay here until you’re ready to publish. URL: <code>/private/</code>
+    </div>
+
+    <section id="strategy">
+      <div class="section-inner">
+        <div class="section-kicker">Private</div>
+        <h2 class="section-title">Strategy drafts</h2>
+        <p class="section-intro">
+          Working notes from strategy / scouting writing — held off the public homepage for now.
+        </p>
+
+        <article class="strategy-block">
+          <h3>Look past the ERA when the arsenal is stable</h3>
+          <div class="meta">Pitching</div>
+          <p>
+            If velocity, movement, chase, and whiff barely change year to year, the regression is often
+            in contact quality and mix — fly-ball and air-pull rates, secondaries getting hit for damage —
+            not a sudden stuff collapse. Adjustments should target usage, location, and which pitches
+            still earn their keep on run value, not a full rewrite of the arsenal.
+          </p>
+        </article>
+
+        <article class="strategy-block">
+          <h3>Advance that fits on one page</h3>
+          <div class="meta">Scouting</div>
+          <p>
+            Build the plan from the hitter outward: where they do damage, where they chase and miss,
+            and which pitch types they actually handle. Match that to what the starter already does well —
+            early-count pitches and putaways — then hand coaches a short story, a tight table, and heat maps.
+            When results go sideways after good adherence, sort execution, stuff, tipping, opponent adjustment,
+            and noise before throwing out the plan.
+          </p>
+        </article>
+
+        <article class="strategy-block">
+          <h3>Cross-league projection is about stability, not one showcase</h3>
+          <div class="meta">International</div>
+          <p>
+            Short tournament samples are useful color; multi-year command and strikeout-to-walk trends
+            travel more reliably. Role grades should weight arsenal depth, feel, and durability alongside velo.
+            After a jump to MLB, plan for swing-plane and zone differences — vertical chase, sequencing that
+            hides average heaters — and insist on medicals and biomechanics before locking a projection.
+          </p>
+        </article>
+
+        <article class="strategy-block">
+          <h3>Scout to your development edge</h3>
+          <div class="meta">Player development</div>
+          <p>
+            Identify traits that translate, and players whose gaps your coaches and performance staff
+            are good at closing. Grow surplus in what you develop best, then use that depth to fill holes.
+            When picks miss, ask whether it was identification, model confidence, or development —
+            and keep scouting, analytics, and coaching in the same conversation instead of competing reports.
+          </p>
+        </article>
+
+        <article class="strategy-block">
+          <h3>Free agency is performance, health, and market — together</h3>
+          <div class="meta">Player valuation</div>
+          <p>
+            Baseline with results and expected metrics, then layer stuff/command, age, and medical history.
+            Comps and contract markets set the price; the recommendation is where upside, leverage role,
+            and remaining health risk actually meet.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cv">
+      <div class="section-inner">
+        <div class="section-kicker">Private · Computer vision</div>
+        <h2 class="section-title">Vision &amp; video projects</h2>
+        <p class="section-intro">
+          Draft detail on computer-vision and video pipelines. Public Lab already surfaces the short cards;
+          richer notes live here until you promote them.
+        </p>
+
+        <div class="grid-2">
+          <a class="card" href="https://colbymorris08.github.io/PreFlightCommand/" target="_blank" rel="noopener">
+            <div class="meta">JavaScript · OpenCommand · Statcast</div>
+            <h3>PreFlight Command</h3>
+            <p>Broadcast glove CV → mitt XYZ targets vs Statcast locations. Filters by outing, pitch type, and baserunners; live Savant video on click. Built on OpenCommand mitt inference + MLB Stats API occupancy.</p>
+            <div class="tags"><span class="tag">Computer Vision</span><span class="tag">Command</span></div>
+          </a>
+          <article class="card">
+            <div class="meta">CV · Catcher / pitch tips</div>
+            <h3>PreFlight Pitch Tips</h3>
+            <p>Companion video tooling around mitt targets and location miss patterns for pitcher/catcher feedback loops.</p>
+            <div class="tags"><span class="tag">Video</span><span class="tag">PD</span></div>
+          </article>
+          <article class="card">
+            <div class="meta">Edgertronic · Rapsodo · Trackman</div>
+            <h3>High-speed + ball-flight stack</h3>
+            <p>Day-to-day pitch design with Edgertronic for spin/axis cues, Rapsodo/Trackman for movement and release — same toolkit used with pro pitchers at Driveline and in winter-league PD.</p>
+            <div class="tags"><span class="tag">Pitch Design</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Private draft · <a href="../">Back to public site</a></p>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>
