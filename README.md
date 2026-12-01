@@ -9,7 +9,7 @@ Inspired by the structure and feel of [hedgertronic.com](https://hedgertronic.co
 - **On the Field** — Playing career and baseball ops / coaching roles
 - **In the Lab** — Skills, GitHub projects, and Streamlit apps
 - **On the Page** — Pitcher List & Mets Minors writing, featured X posts
-- **Strategy** — Distilled frameworks from strategy / scouting work samples
+- **Strategy** — Pitching, advance, international, and valuation principles
 - **Languages** — Spanish, Japanese, French, Latin
 
 ## Local preview
