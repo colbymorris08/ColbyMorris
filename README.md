@@ -6,7 +6,8 @@ Inspired by the structure and feel of [hedgertronic.com](https://hedgertronic.co
 
 ## Sections
 
-- **On the Field** — Playing career and baseball ops / coaching roles
+- **On the Field** — Agency, contract roles, and playing career
+- **At the Table** — Arbitration, intl contracts, Haas negotiations / Genske course
 - **In the Lab** — Cross-sport projects, Streamlit apps, CV, Driveline/PULSE/AI
 - **On the Page** — Pitcher List & Mets Minors writing, featured X posts
 - **Languages** — Spanish, Japanese, French, Latin
