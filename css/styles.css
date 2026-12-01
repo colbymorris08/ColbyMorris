@@ -381,6 +381,17 @@ main section {
   color: var(--text-muted);
   font-size: 0.95rem;
 }
+.role ul,
+.card ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.role li,
+.card li {
+  margin-bottom: 0.28rem;
+}
 
 .skills {
   display: flex;
