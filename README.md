@@ -7,7 +7,7 @@ Inspired by the structure and feel of [hedgertronic.com](https://hedgertronic.co
 ## Sections
 
 - **On the Field** — Agency, contract roles, and playing career
-- **At the Table** — Arbitration, intl contracts, Haas negotiations / Genske course
+- **At the Table** — Negotiated deals + MBA/JD courses (Genske)
 - **In the Lab** — Cross-sport projects, Streamlit apps, CV, Driveline/PULSE/AI
 - **On the Page** — Pitcher List & Mets Minors writing, featured X posts
 - **Languages** — Spanish, Japanese, French, Latin
